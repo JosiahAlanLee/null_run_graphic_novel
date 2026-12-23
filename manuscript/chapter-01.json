@@ -1,0 +1,38 @@
+{
+  "title": "NULL RUN",
+  "chapter": "Chapter One: The Gauge",
+  "scenes": [
+    {
+      "heading": "INT. CISTERN CONTROL ROOM - NIGHT",
+      "action": [
+        "Rain ticks against a high window. A painted staff gauge disappears into black water.",
+        "Mara Venn, a maintenance recorder, holds a paper log against her chest. The printed level and the painted level disagree."
+      ],
+      "dialogue": [
+        {"character": "MARA", "line": "Report the water. Not the number we want."},
+        {"character": "CONTROL", "line": "Then tell me which mark is real."}
+      ]
+    },
+    {
+      "heading": "INT. PUMP GALLERY - CONTINUOUS",
+      "action": [
+        "A red route lamp wakes above a sealed door. Somewhere below, a pump starts without being touched.",
+        "Mara follows the cable tray as the gauge needle trembles once and stops."
+      ],
+      "dialogue": [
+        {"character": "MARA", "line": "That needle has been broken for six years."},
+        {"character": "CONTROL", "line": "No. It has been waiting."}
+      ]
+    },
+    {
+      "heading": "INT. OUTFALL STAIR - LATER",
+      "action": [
+        "The door opens on a stair climbing beyond the flood line. Mara steps through, carrying the unchanged log.",
+        "Behind her, the control-room gauge settles on a third value."
+      ],
+      "dialogue": [
+        {"character": "MARA", "line": "Log the discrepancy. Leave the water out of the verdict."}
+      ]
+    }
+  ]
+}
